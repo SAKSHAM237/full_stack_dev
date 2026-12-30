@@ -1,0 +1,12 @@
+{
+  "name": "assignment-3",
+  "version": "1.0.0",
+  "description": "Express website demonstrating routing and middleware",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

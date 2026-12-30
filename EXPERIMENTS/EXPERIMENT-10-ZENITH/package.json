@@ -1,0 +1,12 @@
+{
+  "name": "zenith",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zenith - Real-time astronomical phenomenon tracker with interactive 3D sky dome",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "start:server": "npm --prefix server start",
+    "build:client": "npm --prefix client run build"
+  }
+}
